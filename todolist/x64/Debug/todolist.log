@@ -1,0 +1,5 @@
+﻿  Kaynak.cpp
+C:\Users\sefa9\source\repos\todolist\todolist\Kaynak.cpp(16,17): warning C4834: [[nodiscard]] özniteliğine sahip işlevin dönüş değerinin atılması
+C:\Users\sefa9\source\repos\todolist\todolist\Kaynak.cpp(17,17): warning C4834: [[nodiscard]] özniteliğine sahip işlevin dönüş değerinin atılması
+C:\Users\sefa9\source\repos\todolist\todolist\Kaynak.cpp(13,22): warning C4101: 'a': yerel değişken başvurusu kaldırıldı
+  todolist.vcxproj -> C:\Users\sefa9\source\repos\todolist\x64\Debug\todolist.exe
